@@ -6,6 +6,10 @@ Extract and summarize guest complaints from hotel reviews to help hospitality te
 
 Guest reviews often mix praise, neutral feedback, and specific complaints into long blocks of text. This project processes hotel review data and extracts structured complaint information—such as complaint categories, issue summaries, and sentiment/severity context—so teams can analyze trends instead of reading every review manually.
 
+
+https://github.com/user-attachments/assets/ec373c48-be15-4ea9-859b-7d74b9b28c40
+
+
 ## Features
 
 - **Complaint Identification:** Detects and isolates negative feedback and service/facility issues from hotel reviews.
