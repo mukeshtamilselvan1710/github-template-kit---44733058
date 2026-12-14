@@ -1,0 +1,121 @@
+review_id,hotel_branch,stay_month,rating,review_text
+R001,Bengaluru,February,2,The room was dirty and the bathroom had stains.
+R002,Chennai,May,1,The air conditioner was not working during the night.
+R003,Hyderabad,February,2,The breakfast was cold and the coffee tasted stale.
+R004,Chennai,June,2,Check-in took nearly forty minutes and the receptionist was unhelpful.
+R005,Mumbai,January,1,There was an unexpected charge on my final bill.
+R006,Bengaluru,March,2,The shower was leaking and the bathroom floor stayed wet.
+R007,Chennai,March,1,The bedsheets were not changed and the towels were dirty.
+R008,Bengaluru,May,3,"The staff at reception were polite, but the room key stopped working twice."
+R009,Hyderabad,June,2,The food arrived late and was not hot.
+R010,Chennai,May,2,The bill included a service fee that was never explained.
+R011,Chennai,May,2,The lift was out of order and the corridor lights were flickering.
+R012,Mumbai,March,3,"The room was clean, but the Wi-Fi kept disconnecting."
+R013,Hyderabad,February,5,The receptionist handled our booking quickly and politely.
+R014,Bengaluru,January,5,"Excellent breakfast, clean room and friendly staff. I enjoyed my stay."
+R015,Chennai,June,5,Everything was comfortable and the service was excellent.
+R016,Mumbai,May,2,The room smelled unpleasant and the air conditioner made a loud noise.
+R017,Mumbai,March,1,The bathroom was not cleaned properly and there was no fresh towel.
+R018,Bengaluru,April,1,The restaurant served undercooked food and the waiter ignored us.
+R019,Mumbai,June,2,My booking was not found at reception and check-in was delayed.
+R020,Bengaluru,March,1,I was charged twice for the same night.
+R021,Mumbai,June,1,"The room was dirty, the AC was broken, breakfast was cold, check-in was delayed, and the bill had an extra charge."
+R022,Bengaluru,April,5,The staff were welcoming and the room was spotless.
+R023,Chennai,March,2,Hot water was unavailable and the bathroom tap was leaking.
+R024,Chennai,April,3,"The restaurant menu had limited options, but the staff were friendly."
+R025,Mumbai,May,2,The checkout process was slow and the invoice had the wrong room number.
+R026,Mumbai,May,4,The room was quiet and housekeeping did a great job.
+R027,Hyderabad,April,2,The TV remote was broken and two lights did not work.
+R028,Bengaluru,March,5,The breakfast was delicious and the dining area was clean.
+R029,Mumbai,April,2,The receptionist spoke rudely and did not explain the deposit.
+R030,Chennai,March,2,There was dust on the desk and the bin had not been emptied.
+R031,Hyderabad,January,2,"Overall, the room was dirty and the bathroom had stains."
+R032,Hyderabad,March,1,the air conditioner was not working during the night.
+R033,Hyderabad,April,2,the breakfast was cold and the coffee tasted stale.
+R034,Bengaluru,May,2,check-in took nearly forty minutes and the receptionist was unhelpful.
+R035,Hyderabad,January,1,"During my stay, there was an unexpected charge on my final bill."
+R036,Hyderabad,February,2,the shower was leaking and the bathroom floor stayed wet.
+R037,Chennai,May,1,"During my stay, the bedsheets were not changed and the towels were dirty."
+R038,Mumbai,February,3,"Overall, the staff at reception were polite, but the room key stopped working twice."
+R039,Mumbai,June,2,"Unfortunately, the food arrived late and was not hot."
+R040,Hyderabad,January,2,"During my stay, the bill included a service fee that was never explained."
+R041,Bengaluru,June,2,the lift was out of order and the corridor lights were flickering.
+R042,Chennai,January,3,"During my stay, the room was clean, but the Wi-Fi kept disconnecting."
+R043,Hyderabad,January,5,"During my stay, the receptionist handled our booking quickly and politely."
+R044,Hyderabad,January,5,"During my stay, excellent breakfast, clean room and friendly staff. I enjoyed my stay."
+R045,Hyderabad,June,5,everything was comfortable and the service was excellent.
+R046,Mumbai,June,2,"During my stay, the room smelled unpleasant and the air conditioner made a loud noise."
+R047,Hyderabad,June,1,"Overall, the bathroom was not cleaned properly and there was no fresh towel."
+R048,Mumbai,January,1,the restaurant served undercooked food and the waiter ignored us.
+R049,Chennai,January,2,"Unfortunately, my booking was not found at reception and check-in was delayed."
+R050,Mumbai,June,1,"During my stay, i was charged twice for the same night."
+R051,Mumbai,January,1,"the room was dirty, the AC was broken, breakfast was cold, check-in was delayed, and the bill had an extra charge."
+R052,Hyderabad,June,5,"During my stay, the staff were welcoming and the room was spotless."
+R053,Bengaluru,January,2,"Unfortunately, hot water was unavailable and the bathroom tap was leaking."
+R054,Bengaluru,March,3,"the restaurant menu had limited options, but the staff were friendly."
+R055,Bengaluru,May,2,the checkout process was slow and the invoice had the wrong room number.
+R056,Hyderabad,January,4,"Unfortunately, the room was quiet and housekeeping did a great job."
+R057,Chennai,March,2,"During my stay, the TV remote was broken and two lights did not work."
+R058,Hyderabad,May,5,the breakfast was delicious and the dining area was clean.
+R059,Hyderabad,March,2,"During my stay, the receptionist spoke rudely and did not explain the deposit."
+R060,Bengaluru,January,2,there was dust on the desk and the bin had not been emptied.
+R061,Hyderabad,May,2,"During my stay, the room was dirty and the bathroom had stains."
+R062,Bengaluru,February,1,the air conditioner was not working during the night.
+R063,Hyderabad,January,2,"Overall, the breakfast was cold and the coffee tasted stale."
+R064,Hyderabad,March,2,"Overall, check-in took nearly forty minutes and the receptionist was unhelpful."
+R065,Bengaluru,January,1,"During my stay, there was an unexpected charge on my final bill."
+R066,Chennai,June,2,"Unfortunately, the shower was leaking and the bathroom floor stayed wet."
+R067,Bengaluru,June,1,"During my stay, the bedsheets were not changed and the towels were dirty."
+R068,Chennai,January,3,"Unfortunately, the staff at reception were polite, but the room key stopped working twice."
+R069,Bengaluru,May,2,"Overall, the food arrived late and was not hot."
+R070,Chennai,April,2,"Unfortunately, the bill included a service fee that was never explained."
+R071,Mumbai,January,2,the lift was out of order and the corridor lights were flickering.
+R072,Hyderabad,June,3,"During my stay, the room was clean, but the Wi-Fi kept disconnecting."
+R073,Hyderabad,May,5,"During my stay, the receptionist handled our booking quickly and politely."
+R074,Bengaluru,March,5,"Overall, excellent breakfast, clean room and friendly staff. I enjoyed my stay."
+R075,Mumbai,June,5,"Unfortunately, everything was comfortable and the service was excellent."
+R076,Hyderabad,May,2,the room smelled unpleasant and the air conditioner made a loud noise.
+R077,Bengaluru,May,1,the bathroom was not cleaned properly and there was no fresh towel.
+R078,Mumbai,May,1,"Unfortunately, the restaurant served undercooked food and the waiter ignored us."
+R079,Bengaluru,March,2,"Unfortunately, my booking was not found at reception and check-in was delayed."
+R080,Bengaluru,March,1,"Unfortunately, i was charged twice for the same night."
+R081,Hyderabad,February,1,"Overall, the room was dirty, the AC was broken, breakfast was cold, check-in was delayed, and the bill had an extra charge."
+R082,Hyderabad,April,5,"During my stay, the staff were welcoming and the room was spotless."
+R083,Chennai,April,2,"Unfortunately, hot water was unavailable and the bathroom tap was leaking."
+R084,Bengaluru,January,3,"During my stay, the restaurant menu had limited options, but the staff were friendly."
+R085,Hyderabad,March,2,the checkout process was slow and the invoice had the wrong room number.
+R086,Chennai,May,4,"During my stay, the room was quiet and housekeeping did a great job."
+R087,Bengaluru,May,2,"During my stay, the TV remote was broken and two lights did not work."
+R088,Chennai,May,5,"Unfortunately, the breakfast was delicious and the dining area was clean."
+R089,Chennai,January,2,"Unfortunately, the receptionist spoke rudely and did not explain the deposit."
+R090,Chennai,January,2,there was dust on the desk and the bin had not been emptied.
+R091,Bengaluru,March,2,the room was dirty and the bathroom had stains.
+R092,Mumbai,April,1,"Unfortunately, the air conditioner was not working during the night."
+R093,Mumbai,June,2,"Unfortunately, the breakfast was cold and the coffee tasted stale."
+R094,Bengaluru,May,2,check-in took nearly forty minutes and the receptionist was unhelpful.
+R095,Mumbai,January,1,"Unfortunately, there was an unexpected charge on my final bill."
+R096,Bengaluru,January,2,"During my stay, the shower was leaking and the bathroom floor stayed wet."
+R097,Mumbai,March,1,the bedsheets were not changed and the towels were dirty.
+R098,Mumbai,January,3,"the staff at reception were polite, but the room key stopped working twice."
+R099,Hyderabad,March,2,the food arrived late and was not hot.
+R100,Bengaluru,April,2,"During my stay, the bill included a service fee that was never explained."
+R101,Hyderabad,April,2,"Unfortunately, the lift was out of order and the corridor lights were flickering."
+R102,Bengaluru,April,3,"Unfortunately, the room was clean, but the Wi-Fi kept disconnecting."
+R103,Bengaluru,May,5,"Unfortunately, the receptionist handled our booking quickly and politely."
+R104,Mumbai,January,5,"During my stay, excellent breakfast, clean room and friendly staff. I enjoyed my stay."
+R105,Mumbai,May,5,"Overall, everything was comfortable and the service was excellent."
+R106,Chennai,February,2,"During my stay, the room smelled unpleasant and the air conditioner made a loud noise."
+R107,Mumbai,May,1,"During my stay, the bathroom was not cleaned properly and there was no fresh towel."
+R108,Hyderabad,January,1,"During my stay, the restaurant served undercooked food and the waiter ignored us."
+R109,Bengaluru,February,2,"Unfortunately, my booking was not found at reception and check-in was delayed."
+R110,Hyderabad,March,1,i was charged twice for the same night.
+R111,Hyderabad,January,1,"During my stay, the room was dirty, the AC was broken, breakfast was cold, check-in was delayed, and the bill had an extra charge."
+R112,Bengaluru,April,5,"Unfortunately, the staff were welcoming and the room was spotless."
+R113,Hyderabad,April,2,"During my stay, hot water was unavailable and the bathroom tap was leaking."
+R114,Hyderabad,June,3,"the restaurant menu had limited options, but the staff were friendly."
+R115,Hyderabad,March,2,"Overall, the checkout process was slow and the invoice had the wrong room number."
+R116,Mumbai,June,4,"During my stay, the room was quiet and housekeeping did a great job."
+R117,Chennai,January,2,the TV remote was broken and two lights did not work.
+R118,Hyderabad,January,5,"During my stay, the breakfast was delicious and the dining area was clean."
+R119,Hyderabad,June,2,"During my stay, the receptionist spoke rudely and did not explain the deposit."
+R120,Bengaluru,January,2,"Unfortunately, there was dust on the desk and the bin had not been emptied."
