@@ -46,6 +46,17 @@ The application analyses hotel customer reviews, identifies complaints using AI 
 
 It helps hotel management understand customer problems, identify recurring complaints and make better decisions to improve customer satisfaction.
 
+
+
+https://github.com/user-attachments/assets/7a6a174f-cb20-41b1-b3ed-2923c1abef1d
+
+
+
+
+
+
+
+
 ### Objectives
 
 - Analyse hotel customer reviews.
@@ -56,6 +67,8 @@ It helps hotel management understand customer problems, identify recurring compl
 - Filter reviews based on hotel branch, rating and month.
 - Generate AI-powered complaint insights.
 - Help hotel management improve customer satisfaction.
+
+
 
 ### Technologies Used
 
